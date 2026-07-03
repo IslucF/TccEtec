@@ -1,0 +1,292 @@
+body {
+    display: flex;
+    padding-left: 2rem;
+}
+
+main {
+    width: 100%;
+    margin-left: 2rem;
+    margin-top: 2rem;
+}
+
+section {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+    border-bottom: 3px solid var(--cor-escura);
+    border-radius: var(--border-radius-1);
+    width: 97%;
+    padding-block: 5rem 10rem;
+}
+
+section:last-child {
+    border-bottom: none;
+    padding-block: 0rem 10rem;
+}
+
+section:nth-last-child(2) {
+    border-bottom: none;
+}
+
+.perfil-empresa {
+    padding-block: 2rem 5rem;
+}
+
+.perfil .descricao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.conteudo {
+    display: flex;
+    justify-content: space-around;
+    width: 70%;
+}
+
+main h2 {
+    font-size: 2rem;
+}
+
+section h2 {
+    margin-bottom: 5rem;
+}
+
+.perfil {
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.remover-conta h2 {
+    color: var(--cor-secundaria);
+}
+
+.perfil:not(.imagem) {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.perfil span:not(.edit) {
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+
+#nome {
+    text-transform: capitalize;
+}
+
+.perfil button {
+    font-size: 1rem;
+    min-width: 10rem;
+}
+
+.perfil.imagem:hover {
+    transform: scale(1.05);
+}
+
+.perfil.imagem:active {
+    transform: scale(1);
+}
+
+img {
+    width: 11rem;
+    height: 11rem;
+    border-radius: 50%;
+}
+
+.edit {
+    background-color: var(--cor-branca);
+    padding: 3px 9px;
+    border-radius: 50%;
+    margin-left: -3rem;
+}
+
+#btn-mostrar {
+    color: var(--cor-terciaria);
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+main button {
+    min-width: 20rem;
+    background-color: var(--cor-primaria);
+    color: var(--cor-escura);
+    padding: var(--padding);
+    box-shadow: var(--box-shadow);
+    border-radius: var(--border-radius-2);
+    font-weight: bold;
+    font-size: 1.2rem;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+button:active {
+    transform: scale(1);
+    box-shadow: none;
+}
+
+#btn-excluir {
+    background-color: var(--cor-secundaria);
+}
+
+#btn-desativar {
+    background-color: var(--cor-clara);
+    color: var(--cor-secundaria);
+}
+
+input[type=text] {
+    border-radius: var(--border-radius-2);
+    padding: .5rem;
+    text-align: center;
+    width: 50%;
+    background-color: var(--cor-clara);
+    color: var(--cor-escura);
+    border-bottom: 2px solid var(--cor-primaria);
+}
+
+.picture #picture-input {
+    display: none;
+}
+
+.picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 11rem;
+    height: 11rem;
+    background-color: var(--cor-clara);
+    box-shadow: var(--box-shadow);
+    border: 3px dashed var(--info);
+    border-radius: 50%;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.picture:hover {
+    transform: scale(1.05);
+}
+
+.picture:active {
+    transform: scale(1);
+    box-shadow: none;
+}
+
+.picture-img {
+    width: 11rem;
+    height: 11.5rem;
+    border-radius: 50%;
+}
+
+#desativar,
+#excluir {
+    min-width: 50%;
+    min-height: 80%;
+    color: var(--cor-escura);
+}
+
+#desativar[open],
+#excluir[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+#desativar > h1,
+#desativar > h2,
+#desativar > span > strong {
+    color: var(--cor-secundaria);
+}
+
+#desativar #btn-desativar-modal,
+#excluir #btn-excluir-modal {
+    margin-top: 5rem;
+}
+
+#btn-desativar-modal {
+    background-color: var(--cor-secundaria);
+}
+
+#excluir {
+    background-color: var(--cor-secundaria);
+}
+
+#excluir > h1,
+#excluir > h2,
+#excluir > span > strong,
+#excluir #btn-fechar-excluir {
+    color: var(--background);
+}
+
+#btn-excluir-modal {
+    background-color: var(--background);
+}
+
+/* media queries */
+@media (max-width: 1200px) {
+    section {
+        width: 100%;
+        padding-block: 3rem 5rem;
+        gap: 1.5rem;
+        display: block;
+    }
+
+    .perfil, .perfil-empresa, .conteudo {
+        display: block;
+        width: 100%;
+        text-align: center;
+    }
+
+    .perfil .descricao {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 1rem;
+    }
+
+    .perfil button, .conteudo button {
+        width: 50%;
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+
+    img {
+        width: 8rem;
+        height: 8rem;
+    }
+
+    input[type=text] {
+        width: 80%;
+        margin: 0 auto;
+    }
+
+    #btn-mostrar {
+        font-size: 1rem;
+    }
+
+    .picture {
+        width: 8rem;
+        height: 8rem;
+        margin: 0 auto;
+    }
+
+    main h2 {
+        font-size: 1.6rem;
+    }
+
+    section h2 {
+        margin-bottom: 3rem;
+        text-align: center;
+    }
+
+    .relate strong {
+        padding: 1rem;
+    }
+}
+

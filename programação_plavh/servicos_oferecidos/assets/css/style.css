@@ -1,0 +1,90 @@
+body {
+    display: flex;
+    padding-inline: 2rem;
+}
+
+.container {
+    width: 85%;
+    height: 85vh;
+    margin-left: 2rem;
+    margin-top: 2rem;
+}
+
+main {
+    width: 100%;
+    height: 100%;
+    background-color: var(--cor-branca);
+    padding: var(--padding-card);
+    border-radius: var(--border-radius-card);
+    box-shadow: var(--box-shadow);
+    margin-top: 2rem;
+    overflow-y: auto;
+    transition: all .3s ease;
+}
+
+main:hover {
+    box-shadow: none;
+}
+
+.servicos-oferecidos .servicos {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 1.4rem;
+    margin-top: 1rem;
+    transition: all .3s ease;
+}
+
+.servicos .servico {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    transition: transform 0.3s ease;
+}
+
+.servico img {
+    width: 5rem;
+    height: 5rem;
+    margin-bottom: .4rem;
+    border-radius: 50%;
+}
+
+.servico:hover {
+    cursor: pointer;
+    transform: scale(1.05);
+}
+
+.picture #picture-input {
+    display: none;
+}
+
+.picture {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 5rem;
+    height: 5rem;
+    background-color: var(--cor-clara);
+    box-shadow: var(--box-shadow);
+    border: 3px dashed var(--info);
+    border-radius: 50%;
+    font-size: .7rem;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.picture:hover {
+    transform: scale(1.05);
+}
+
+.picture:active {
+    transform: scale(1);
+    box-shadow: none;
+}
+
+.picture-img {
+    width: 5rem;
+    height: 5.5rem;
+    border-radius: 50%;
+}

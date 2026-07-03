@@ -1,0 +1,122 @@
+body {
+    display: flex;
+    padding-inline: 2rem;
+}
+
+main {
+    width: 100%;
+    margin-left: 5rem;
+    margin-top: 1rem;
+}
+
+.conteudo {
+    width: 100%;
+    height: 90%;
+    display: flex;
+    margin-top: 1.5rem;
+}
+
+.notificacoes {
+    width: 25%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    background-color: var(--cor-branca);
+    border-radius: var(--border-radius-card);
+    padding: var(--padding);
+    box-shadow: var(--box-shadow);
+    transition: all .3s ease;
+}
+
+.notificacoes:hover {
+    box-shadow: none;
+}
+
+.mensagem {
+    width: 65%;
+    height: 95%;
+    background-color: var(--cor-branca);
+    border-radius: var(--padding-card);
+    padding: var(--padding);
+    box-shadow: var(--box-shadow);
+    margin-left: 5rem;
+    transition: all .3s ease;
+}
+
+.nao-lido {
+    color: var(--cor-escura);
+}
+
+.lido {
+    color: var(--info);
+}
+
+.mensagem:hover {
+    box-shadow: none;
+}
+
+.notificacao {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: var(--border-radius-1);
+    padding: var(--padding);
+    border-bottom: 2px solid;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all .5s ease;
+}
+
+.notificacao:hover:not(.active) {
+    transform: scale(1.015);
+}
+
+.notificacao:active {
+    transform: scale(1);
+}
+
+.notificacao.active {
+    background-color: var(--cor-clara);
+    color: var(--cor-terciaria);
+}
+
+.notificacao.active:hover {
+    transform: scale(.985);
+}
+
+.mensagem {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 2rem;
+    font-size: 1.5rem;
+}
+
+.mensagem h2 {
+    font-size: 2rem;
+    margin-bottom: 5rem;
+}
+
+#btn-confirmar {
+    background-color: var(--cor-primaria);
+    color: var(--cor-escura);
+    border-radius: var(--border-radius-card);
+    padding: var(--padding-card);
+    box-shadow: var(--box-shadow);
+    margin-top: 2rem;
+    font-size: 1.8rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+#btn-confirmar:hover {
+    transform: scale(1.1);
+}
+
+#btn-confirmar:active {
+    transform: scale(1);
+    box-shadow: none;
+}

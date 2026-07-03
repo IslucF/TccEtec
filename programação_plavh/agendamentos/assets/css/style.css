@@ -1,0 +1,92 @@
+body {
+    display: flex;
+    padding-inline: 2rem;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    width: 100%;
+    margin-left: 2rem;
+    margin-top: 1rem;
+}
+
+.semana {
+    display: flex;
+    justify-content: space-around;
+}
+
+.dia {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    min-width: 8rem;
+    background-color: var(--cor-escura);
+    color: var(--cor-branca);
+    padding: var(--padding) var(--padding-card);
+    border-radius: var(--border-radius-2);
+    box-shadow: var(--box-shadow);
+    font-weight: bold;
+    transition: all .3s ease;
+}
+
+.dia:hover {
+    transform: scale(1.05);
+    cursor: pointer;
+}
+
+.dia:active {
+    transform: scale(1);
+    box-shadow: none;
+}
+
+.dia.active {
+    background-color: var(--cor-primaria);
+    color: var(--cor-escura);
+}
+
+.dia .numero {
+    font-size: 2rem;
+}
+
+.dia .dia-semana {
+    font-size: 1.2rem;
+    text-transform: capitalize;
+}
+
+.periodos {
+    display: flex;
+    gap: 7rem;
+    margin: 0 auto;
+}
+
+.periodo {
+    background-color: var(--cor-secundaria);
+    color: var(--cor-escura);
+    padding: var(--padding);
+    border-radius: var(--border-radius-1);
+    box-shadow: var(--box-shadow);
+    font-weight: bold;
+    font-size: 1.4rem;
+}
+
+.horarios {
+    display: grid;
+    grid-template-columns: repeat(3, 12rem);
+    gap: 2rem;
+    margin: 0 auto;
+}
+
+.agendamento {
+    background-color: var(--cor-escura);
+    color: var(--cor-branca);
+    padding: var(--padding);
+    border-radius: var(--border-radius-1);
+    box-shadow: var(--box-shadow);
+}
+
+.agendamento.vazio {
+    background-color: var(--info);
+}
